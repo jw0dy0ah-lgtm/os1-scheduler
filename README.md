@@ -1,2 +1,30 @@
-# os1-scheduler
-CPU Scheduling Simulator using FCFS and SJF algorithms in Python.
+CPU Scheduling Simulation
+معلومات المشروع
+• المادة: نظم التشغيل 1 (Operating Systems 1)
+• المجموعة: ZBT5
+• الجامعة: جامعة القرطبة الخاصة
+• كلية: الهندسة المعلوماتية
+
+أعضاء المجموعة
+1. جودي عبدالرحيم عثمان
+2. سوز هايل الخليل
+
+وصف المشروع
+برنامج لمحاكاة جدولة المعالج باستخدام لغة Python، ويطبق خوارزميتي:
+
+• FCFS (First Come First Served)
+• SJF (Shortest Job First)
+
+يقوم البرنامج بقراءة بيانات العمليات من ملف input.txt، وحساب أزمنة الانتظار والدوران والاستجابة، ورسم مخططات جانت ومقارنة نتائج الخوارزميتين.
+
+متطلبات التشغيل
+• Python 3
+• مكتبة Matplotlib
+
+طريقة تشغيل البرنامج
+1. ضع الملفين main.py وinput.txt في المجلد نفسه.
+2. ثبّت مكتبة Matplotlib إذا لم تكن مثبتة:
+pip install matplotlib
+3. افتح Terminal داخل مجلد المشروع.
+4. شغّل الأمر:
+python main.py
